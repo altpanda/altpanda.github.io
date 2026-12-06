@@ -1,1 +1,190 @@
-Hello..
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Altpanda — The Home of Mobile Apps | Naeil Golf, TrikPop, OVERRUNE×</title>
+  <!-- Google Search Console 인증 태그를 발급받으신 후 아래 줄의 content 값을 교체하세요 -->
+  <!-- <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE" /> -->
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --border: #e2e8f0;
+      --accent: #16a34a;
+      --accent-soft: #dcfce7;
+      --link: #2563eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 64px 24px 48px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .brand {
+      font-size: 0.875rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      max-width: 560px;
+      margin: 0 auto;
+    }
+
+    .apps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .app-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      transition: box-shadow 0.2s ease, transform 0.2s ease;
+    }
+
+    .app-card:hover {
+      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.06);
+      transform: translateY(-2px);
+    }
+
+    .app-card.featured {
+      border-color: #bbf7d0;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .app-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      background: #f1f5f9;
+      color: var(--text-secondary);
+    }
+
+    .badge.golf {
+      background: var(--accent-soft);
+      color: #15803d;
+    }
+
+    .app-desc {
+      color: var(--text-secondary);
+      font-size: 0.975rem;
+      margin-bottom: 16px;
+    }
+
+    .app-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+    }
+
+    .app-links a {
+      color: var(--link);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .app-links a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--text-primary);
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Altpanda Studio</div>
+      <h1>the home of mobile apps.</h1>
+      <p class="subtitle">
+        Crafting intuitive mobile utilities and engaging puzzle games for iOS and Android.
+      </p>
+    </header>
+
+    <main class="apps-grid">
+      <!-- Naeil Golf (OAuth 브랜드 인증 심사 통과를 위해 앱 이름과 목적을 명확히 표기) -->
+      <section class="app-card featured" id="naeil-golf">
+        <div class="card-header">
+          <h2 class="app-title">Naeil Golf</h2>
+          <span class="badge golf">Sports &amp; Utility</span>
+        </div>
+        <p class="app-desc">
+          Naeil Golf is a mobile golf companion app that helps golfers scan paper scorecards, track round scores, manage handicaps, and analyze course statistics across iOS and Android.
+        </p>
+        <div class="app-links">
+          <!-- 기존
